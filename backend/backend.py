@@ -12,6 +12,7 @@ class User(SQLModel, table=True):
 
 class Meeting(SQLModel, table=True):
     id: Optional[int] = Field(default=None, primary_key=True)
+    print("inside the meeting module")
     user_email: str
     title: str
     start_time: datetime
@@ -19,3 +20,4 @@ class Meeting(SQLModel, table=True):
     meet_url: str
     calendar_event_url: str
     calendar_event_id: str
+
